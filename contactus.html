@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> All Products - RedStore</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" herf="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+</head>
+<body>
+    
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="logo.png" alt="storelogo" width="125px"></a>
+            </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Product</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contactus.html">Contact Us</a></li>
+                    <li><a href="account.html">Account</a></li>
+                </ul>
+            </nav>
+            <a href="cart.html"><img src="cart.png" alt="cart" width="30px" height="30px"></a>
+            <img src="menu.png" class="menu-icon" onclick="menutoggle()">
+            
+        </div>
+    </div>
+    <!--------------------------contact us---------------->
+    <section class="content">
+        <div class="container">
+            <center><h2>Contact Us</h2></center>
+            <div class="contact-wrapper">
+                <div class="contact-form">
+                    <h3>Send us a message</h3>
+                    <form>
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email">
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><i class="fas fa-phone-alt"></i>+91 7029450429</p>
+                    <p><i class="fas fa-envelope"></i>Redstore@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i>123 street, City, Countey</p>
+                    <div class="live-location">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.2069305880396!2d-122.41941558428784!3d37.77492957975821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858064cb2c6b71%3A0x68bdee84dd28a146!2sGoogle!5e0!3m2!1sen!2s!4v1631234567890!5m2!1sen!2s"
+                            width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   
+
+
+          <!-- -----------footer---------- -->
+           <div class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="footer-col-1">
+
+                        <h3>Download Our App</h3>
+                        <p>Download app for Android and IOS mobile phone</p>
+                        <div class="app-logo">
+                            <img src="play-store.png" >
+                            <img src="app-store.png" >
+                        </div>
+
+                    </div>
+                    <div class="footer-col-2">
+                        <img src="logo.png">
+                        <p>Our purpose is to sustainibility make the pleasure and benefits of sports accessible to the many</p>
+                        </div>
+                        <div class="footer-col-3">
+                            <h3>Useful Links</h3>
+                           <ul>
+                            <li>Cupons</li>
+                            <li>Blog Past</li>
+                            <li>Return Policy</li>
+                            <li>Join Affilates</li>
+                        </ul>
+                    </div>
+                    <div class="footer-col-4">
+                        <h3>Follow us</h3>
+                       <ul>
+                        <li>Facebook</li>
+                        <li>Twitter</li>
+                        <li>Instagram</li>
+                        <li>Youtube</li>
+                    </ul>
+                </div>
+                </div>
+                <hr>
+                <p class="Copyright">Copyright 2024 @website maker</p>
+            </div>
+           </div>
+           <!-- js for toggle menu-------- -->
+            <script>
+                var MenuItems=document.getElementById("MenuItems");
+                MenuItems.style.maxHeight="0px";
+
+                function menutoggle(){
+                    if(MenuItems.style.maxHeight=="0px")
+                {
+                    MenuItems.style.maxHeight="200px";
+                }
+                else
+                {
+                    MenuItems.style.maxHeight="0px";
+                }
+                }
+            </script>
+
+
+       
+</body>
+</html>
